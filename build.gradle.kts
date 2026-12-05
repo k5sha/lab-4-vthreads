@@ -1,5 +1,6 @@
 plugins {
     id("java")
+    application
     jacoco
 }
 
@@ -32,4 +33,8 @@ tasks.jacocoTestReport {
             }
         })
     )
+}
+
+application {
+    mainClass.set("ua.kpi.comsys.vthreads.PerformanceBenchmarkMain")
 }
